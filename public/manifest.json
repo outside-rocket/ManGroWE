@@ -1,0 +1,21 @@
+{
+  "short_name": "ManGroWE",
+  "name": "ManGroWE Grocery Manager",
+  "icons": [
+    {
+      "src": "assets/mang.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/mang.png",
+      "type": "image/png",
+      "sizes": "1024x1024",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff"
+}

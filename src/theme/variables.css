@@ -1,0 +1,69 @@
+/* Ionic Variables and Color Palette */
+:root {
+  /* Mangrowe Theme - Dark Mode Default & Vibrant Green */
+  --ion-color-primary: #00db75;
+  --ion-color-primary-rgb: 0, 219, 117;
+  --ion-color-primary-contrast: #000000;
+  --ion-color-primary-contrast-rgb: 0, 0, 0;
+  --ion-color-primary-shade: #00c167;
+  --ion-color-primary-tint: #1adf83;
+
+  --ion-color-secondary: #00c6ff;
+  --ion-color-secondary-rgb: 0, 198, 255;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-contrast-rgb: 0, 0, 0;
+  --ion-color-secondary-shade: #00aeeb;
+  --ion-color-secondary-tint: #1accff;
+
+  --ion-color-tertiary: #b052ff;
+  --ion-color-tertiary-rgb: 176, 82, 255;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #9b48e0;
+  --ion-color-tertiary-tint: #b863ff;
+
+  --ion-color-success: #2dd36f;
+  --ion-color-warning: #ffc409;
+  --ion-color-danger: #ff4961;
+  --ion-color-dark: #222428;
+  --ion-color-medium: #92949c;
+  --ion-color-light: #f4f5f8;
+
+  --ion-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Roboto', sans-serif;
+  --ion-background-color: #0f1115;
+  --ion-text-color: #ffffff;
+}
+
+body {
+  background-color: var(--ion-background-color);
+  color: var(--ion-text-color);
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Dynamic animations */
+.glow-button {
+  transition: all 0.3s ease;
+}
+.glow-button:hover {
+  box-shadow: 0 0 15px var(--ion-color-primary);
+  transform: translateY(-2px);
+}
+
+ion-content {
+  --background: #0f1115;
+}
+
+ion-tab-bar {
+  --background: rgba(15, 17, 21, 0.85);
+  backdrop-filter: blur(15px);
+  --border: none;
+}
