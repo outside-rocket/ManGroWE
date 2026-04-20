@@ -10,7 +10,7 @@ const getBase64FromImage = (img: HTMLImageElement): string => {
 };
 
 // Hardcoded API key provided by user
-const GEMINI_API_KEY = "AIzaSyC9vn0W-SUYbuse8CSV6mdnEVDlMK4P6gI";
+const GEMINI_API_KEY = "YOUR_API_KEY";
 
 export const predictGroceriesFromImage = async (imageElement: HTMLImageElement | HTMLVideoElement | HTMLCanvasElement) => {
     const base64Image = getBase64FromImage(imageElement as HTMLImageElement);
